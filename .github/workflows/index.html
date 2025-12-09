@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AARUNYA CITY – Smart City Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+<style>
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  background: #f4f7fb;
+  color: #1a1a1a;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+nav {
+  position: sticky;
+  top: 0;
+  background: #ffffff;
+  padding: 15px;
+  text-align: center;
+  z-index: 50;
+  border-bottom: 2px solid #d0e7ff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+nav a {
+  color: #1a1a1a;
+  margin: 0 18px;
+  font-weight: 600;
+  font-size: 18px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #007bff;
+  transform: scale(1.08);
+}
+
+/* SECTIONS */
+.section {
+  display: none;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 0px 25px rgba(0, 0, 0, 0.12);
+  animation: fadeIn 0.8s ease forwards;
+}
+.section.active {
+  display: block;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* TITLES */
+.title {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 25px;
+  color: #0056d6;
+}
+.desc {
+  text-align: center;
+  font-size: 19px;
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* TEAM CARDS */
+.profile-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.profile-box {
+  background: #f9fcff;
+  border: 1px solid #cfe3ff;
+  border-radius: 15px;
+  padding: 25px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 140, 255, 0.15);
+  transition: 0.3s ease;
+}
+.profile-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 30px rgba(0, 140, 255, 0.25);
+}
+.profile-box img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid #007bff;
+  margin-bottom: 15px;
+}
+
+/* IDEA CARDS */
+.ideas-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  justify-content: center;
+}
+.idea-box {
+  flex: 0 1 260px;
+  background: #eef6ff;
+  border: 1px solid #bcd9ff;
+  box-shadow: 0 0 12px rgba(0, 115, 255, 0.15);
+  padding: 15px 20px;
+  border-radius: 12px;
+  color: #1a1a1a;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: 0.3s;
+}
+.idea-box:hover {
+  background: #e3efff;
+  box-shadow: 0 0 25px rgba(0, 115, 255, 0.25);
+  transform: translateY(-5px);
+}
+.idea-box span {
+  font-size: 22px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .idea-box { flex: 1 1 100%; }
+  .profile-container { flex-direction: column; align-items: center; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a onclick="showPage('home')">Home</a>
+  <a onclick="showPage('about')">About</a>
+  <a onclick="showPage('project')">Project</a>
+  <a onclick="showPage('arbiya')">Arbiya</a>
+  <a onclick="showPage('akshata')">Akshata</a>
+  <a onclick="showPage('ankita')">Ankita</a>
+  <a onclick="showPage('sai')">Sai</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section active">
+  <h1 class="title">WELCOME TO AARUNYA CITY</h1>
+  <p class="desc">
+    A futuristic smart city powered by innovation, technology, and sustainable development.
+  </p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h1 class="title">Meet Our Team</h1>
+  <div class="profile-container">
+
+    <div class="profile-box">
+      <img src="https://i.ibb.co/3R0WfKP/user.png" alt="Arbiya" />
+      <h3>Arbiya</h3>
+      <p>USN: 01FE24BCS042</p>
+      <p><b>Skills:</b> C, C++, DSA</p>
+      <p>Works on algorithms and data structuring.</p>
+    </div>
+
+    <div class="profile-box">
+      <img src="https://i.ibb.co/3R0WfKP/user.png" alt="Akshata" />
+      <h3>Akshata</h3>
+      <p>USN: 01FE24BCS150</p>
+      <p><b>Skills:</b> C, C++, DSA</p>
+      <p>Handles front-end and creative ideation.</p>
+    </div>
+
+    <div class="profile-box">
+      <img src="https://i.ibb.co/3R0WfKP/user.png" alt="Ankita" />
+      <h3>Ankita</h3>
+      <p>USN: 01FE24BCS146</p>
+      <p><b>Skills:</b> C, C++, DSA</p>
+      <p>Manages back-end logic and simulations.</p>
+    </div>
+
+    <div class="profile-box">
+      <img src="https://i.ibb.co/3R0WfKP/user.png" alt="Sai" />
+      <h3>Sai</h3>
+      <p>USN: 01FE24BCS160</p>
+      <p><b>Skills:</b> C, C++, DSA</p>
+      <p>Focuses on AI, optimization, and analytics.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECT -->
+<section id="project" class="section">
+  <h1 class="title">AARUNYA CITY – Project Overview</h1>
+  <p class="desc">
+    Aarunya City is a futuristic sustainable metropolitan ecosystem integrating AI, automation, clean energy, innovation, and modern urban planning.
+  </p>
+</section>
+
+<!-- ARBIYA -->
+<section id="arbiya" class="section">
+  <h1 class="title">Arbiya – Business Ideas</h1>
+  <div class="ideas-container">
+    <div class="idea-box"><span>⚡</span> Logistics Hub</div>
+    <div class="idea-box"><span>🏕</span> Eco Resort</div>
+    <div class="idea-box"><span>💻</span> IT Training Center</div>
+    <div class="idea-box"><span>❄</span> Cold Storage</div>
+    <div class="idea-box"><span>🏢</span> Co-working Hub</div>
+    <div class="idea-box"><span>🛍</span> Retail Mall</div>
+    <div class="idea-box"><span>🏥</span> Multi-specialty Hospital</div>
+    <div class="idea-box"><span>⚡</span> EV Charging</div>
+    <div class="idea-box"><span>🚤</span> Waterfront Tourism</div>
+    <div class="idea-box"><span>📦</span> E-commerce Center</div>
+  </div>
+</section>
+
+<!-- AKSHATA -->
+<section id="akshata" class="section">
+  <h1 class="title">Akshata – Business Ideas</h1>
+  <div class="ideas-container">
+    <div class="idea-box"><span>🦾</span> Floating Micro-Farms</div>
+    <div class="idea-box"><span>🛒</span> XR Hologram Shops</div>
+    <div class="idea-box"><span>🎵</span> AI Sound Trails</div>
+    <div class="idea-box"><span>🚴‍♂</span> Energy-Bike Café</div>
+    <div class="idea-box"><span>⏳</span> Simulation Pods</div>
+    <div class="idea-box"><span>🧱</span> Eco-Bricks</div>
+    <div class="idea-box"><span>🗺</span> Scent Navigation Maps</div>
+    <div class="idea-box"><span>🚁</span> Drone Dining</div>
+    <div class="idea-box"><span>🌈</span> Smart Sidewalks</div>
+    <div class="idea-box"><span>🧘‍♀</span> Meditation Pods</div>
+  </div>
+</section>
+
+<!-- ANKITA -->
+<section id="ankita" class="section">
+  <h1 class="title">Ankita – Business Ideas</h1>
+  <div class="ideas-container">
+    <div class="idea-box"><span>♻</span> Recycling Automation</div>
+    <div class="idea-box"><span>🔒</span> Smart Security Systems</div>
+    <div class="idea-box"><span>🛋</span> Eco Interiors</div>
+    <div class="idea-box"><span>👩‍🎓</span> Women Skill Center</div>
+    <div class="idea-box"><span>🛠</span> Innovation Hub</div>
+    <div class="idea-box"><span>🥦</span> Organic Market</div>
+    <div class="idea-box"><span>☀</span> Solar Panels</div>
+    <div class="idea-box"><span>🧘‍♂</span> VR Meditation Studio</div>
+    <div class="idea-box"><span>🖨</span> 3D Printing Lab</div>
+    <div class="idea-box"><span>🚲</span> Bike Sharing</div>
+  </div>
+</section>
+
+<!-- SAI -->
+<section id="sai" class="section">
+  <h1 class="title">Sai – Business Ideas</h1>
+  <div class="ideas-container">
+    <div class="idea-box"><span>🔋</span> Battery Recycling</div>
+    <div class="idea-box"><span>🌐</span> Blockchain Supply Chain</div>
+    <div class="idea-box"><span>🤖</span> AI Analytics</div>
+    <div class="idea-box"><span>📦</span> Automated Warehousing</div>
+    <div class="idea-box"><span>🛰</span> Satellite IoT</div>
+    <div class="idea-box"><span>🚗</span> Autonomous Vehicles</div>
+    <div class="idea-box"><span>🔍</span> Cybersecurity</div>
+    <div class="idea-box"><span>💡</span> Smart Lighting</div>
+    <div class="idea-box"><span>🧠</span> Neural Software</div>
+    <div class="idea-box"><span>📈</span> Data Marketing</div>
+  </div>
+</section>
+
+<script>
+function showPage(id) {
+  document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
